@@ -2,7 +2,7 @@
 
   * [Home](./Home)
   * [Documentations](./Documentations)
-    * [Objectives](./Documentations#Objectives)
-    * [Realization](./Documentations#Realization)
-    * [Conclusion](./Documentations#Conclusion)
+    * [Objectives](./Documentation#Objectives)
+    * [Realization](./Documentation#Realization)
+    * [Conclusion](./Documentation#Conclusion)
 
