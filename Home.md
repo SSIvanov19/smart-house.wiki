@@ -1,0 +1,12 @@
+<img src = "https://cdn.discordapp.com/attachments/820665281453490187/929422365148979211/logo.png" alt="logo" height=300em> <br><br>
+<p><strong><a href = "https://smarthouse.codingburgas.org/" target="_blank" >Smart House </a> is a website containing information about the capabilities of modern "Smart House".</strong></p><br>
+
+<strong>
+<ul>
+<li><a href = "">Documentation</a></li>
+<li><a href = "">Downloads</a> </li>
+<li><a href = "">How to play</a> </li>
+<li><a href = "">Installation </a> </li>
+</ul>
+</strong>
+
