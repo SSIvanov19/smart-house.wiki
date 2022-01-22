@@ -5,4 +5,8 @@
     * [Objectives](./Documentation#Objectives)
     * [Realization](./Documentation#Realization)
     * [Conclusion](./Documentation#Conclusion)
+  * [How to play](./Documentation)
+  * [Installation](./Installation)
+    * [Install the simulation](./Installation#to-install-the-simulation-follow-these-steps)
+    * [Deploy the project](./Installation#to-download-and-deploy-the-project-follow-these-steps)
 
