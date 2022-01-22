@@ -8,7 +8,7 @@
 3. Then just follow the steps in the installation program.
 <img src="https://cdn.discordapp.com/attachments/820665281453490187/934378722738438164/unknown.png" height=400>
 
-4. You are ready, lunch the game by pressing on the shortcut on the desktop. If you want to see how to play, please refer to the following wiki page.
+4. You are ready, lunch the game by pressing on the shortcut on the desktop. If you want to see how to play, please refer to the following [wiki page](https://github.com/SSIvanov19/smart-house/wiki/How-to-play).
 <img src="https://cdn.discordapp.com/attachments/820665281453490187/934379571241971742/unknown.png" height=400>
 
 Note: If you want to play the VR version, you need [Steam VR](https://store.steampowered.com/app/250820/SteamVR/) installed on your computer.
