@@ -4,7 +4,7 @@
 <strong>
 <ul>
 <li><a href = "https://github.com/SSIvanov19/smart-house/wiki/Documentation">Documentation</a></li>
-<li><a href = "">Downloads</a> </li>
+<li><a href = "https://github.com/SSIvanov19/smart-house/releases">Downloads</a> </li>
 <li><a href = "">How to play</a> </li>
 <li><a href = "">Installation </a> </li>
 </ul>
